@@ -1,5 +1,6 @@
 A brief (one sentence) summary describing what you did in the lab.
-Used Wireshark to capture data packets being sent from and to the VM, and the protocols used to send them
+Used Wireshark to capture data packets being sent from and to the VM, and the protocols used to send them.
+
 • Any commands or instructions that you found useful and will need to use again in the
 future.
 Run Wireshark.
@@ -8,4 +9,4 @@ Run Wireshark.
 them.
 N/A
 
-[[lab_1-1]]
+[[Labs]]
