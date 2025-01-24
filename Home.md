@@ -1,3 +1,3 @@
 Welcome to the NET-150-Labs wiki!
 
-[[Labs]]
+[[Net 150 Labs]]
