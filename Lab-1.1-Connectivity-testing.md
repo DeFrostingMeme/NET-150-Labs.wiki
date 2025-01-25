@@ -1,8 +1,8 @@
 A brief (one sentence) summary describing what you did in the lab. 
-Used Wireshark to capture data packets being sent from and to the VM, and the protocols used to send them.
+Used CMD to run Commands like nslookup and ipconfig / all to find and understand IP addresses, Default Gateway, MAC address, and Tracert to trace the hops taken to get to the website.
 
 • Any commands or instructions that you found useful and will need to use again in the future. 
-Run Wireshark.
+tracert, nslookup
 
 • Any problems you ran into during the lab, and what troubleshooting steps you took to fix them. 
 N/A
