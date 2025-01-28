@@ -5,3 +5,5 @@ Directory to all my Net-150 Labs
 [[Lab 2.1 Packet Tracer]]
 
 [[Lab 2.2 Pinging]]
+
+[[Lab 3.1 ARP]]
