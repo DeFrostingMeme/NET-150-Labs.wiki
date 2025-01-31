@@ -1,0 +1,1 @@
+Using Wireshark we pinged both Googles Public DNS Server 8.8.8.8 and our classmates Computer to see the responding MAC addresses. Showing both our Edge MAC address and firewall MAC address as it blocks ping request between devices.
