@@ -13,3 +13,5 @@ Directory to all my Net-150 Labs
 [[Lab 4-1 Observing ARP in Packet Tracer]]
 
 [[Lab 4-2 - Simple Routing Lab]]
+
+[[Lab 4-3 Simple 2-Network Packet Tracer Lab]]
