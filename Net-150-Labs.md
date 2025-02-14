@@ -15,3 +15,5 @@ Directory to all my Net-150 Labs
 [[Lab 4-2 - Simple Routing Lab]]
 
 [[Lab 4-3 Simple 2-Network Packet Tracer Lab]]
+
+[[Lab 5-1 - Routing Class Lab]]
