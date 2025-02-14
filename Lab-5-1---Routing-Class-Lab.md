@@ -5,18 +5,16 @@ Cross-over Cables are used when connecting same layer devices together Switch - 
 
 **Straight Through (Patch Cable) are used:**
 
-Connecting a router to a hub
-
-Connecting a computer to a switch
-
-Connecting a LAN Port to a switch or computer
+Connecting a router to a hub<br/>
+Connecting a computer to a switch<br/>
+Connecting a LAN Port to a switch or computer<br/>
 
 
 **Crossover Cables are used:**
 
-Connecting a computer to a computer
-Connecting a switch to a switch
-Connecting a router to a router
-Connecting a hub to a hub
+Connecting a computer to a computer<br/>
+Connecting a switch to a switch<br/>
+Connecting a router to a router<br/>
+Connecting a hub to a hub<br/>
 
 https://docs.google.com/document/d/1e84tj5kjIC5_w0j62RVqwZXprWyEAuVBEWIoLjUUgU0/edit?tab=t.0
