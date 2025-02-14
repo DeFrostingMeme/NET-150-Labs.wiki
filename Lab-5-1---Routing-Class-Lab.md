@@ -12,7 +12,7 @@ Connecting a computer to a switch
 Connecting a LAN Port to a switch or computer
 
 
-Crossover Cables are used:
+**Crossover Cables are used:**
 
 Connecting a computer to a computer
 
