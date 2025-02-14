@@ -15,11 +15,8 @@ Connecting a LAN Port to a switch or computer
 **Crossover Cables are used:**
 
 Connecting a computer to a computer
-
 Connecting a switch to a switch
-
 Connecting a router to a router
-
 Connecting a hub to a hub
 
 https://docs.google.com/document/d/1e84tj5kjIC5_w0j62RVqwZXprWyEAuVBEWIoLjUUgU0/edit?tab=t.0
