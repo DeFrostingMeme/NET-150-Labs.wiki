@@ -4,14 +4,14 @@ By Connecting each of the different LANs to their respective ports and Gateways 
 Cross-over Cables are used when connecting same layer devices together Switch - Sniffer (Layer 2), or PC - Router (layer 3)
 
 Straight Through (Patch Cable) are used:
-Connecting a router to a hub
-Connecting a computer to a switch
-Connecting a LAN Port to a switch or computer
+ Connecting a router to a hub
+ Connecting a computer to a switch
+ Connecting a LAN Port to a switch or computer
 
 Crossover Cables are used:
-Connecting a computer to a computer
-Connecting a switch to a switch
-Connecting a router to a router
-Connecting a hub to a hub
+ Connecting a computer to a computer
+ Connecting a switch to a switch
+ Connecting a router to a router
+ Connecting a hub to a hub
 
 https://docs.google.com/document/d/1e84tj5kjIC5_w0j62RVqwZXprWyEAuVBEWIoLjUUgU0/edit?tab=t.0
