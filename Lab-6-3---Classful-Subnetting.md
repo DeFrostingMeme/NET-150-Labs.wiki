@@ -1,0 +1,3 @@
+I set up multiple Subnets mimicking our campus buildings (Skiff/Ireland, Joyce, and Foster) using 192.25.10.0 with a /27  (255.255.255.224 ) Netmask giving each building 30 usable host addresses, and /30 (255.255.255.252) for the routers connected to each other using serial DTE as they only need 2 usable addresses for communication. 
+
+RIP is the IP Address that the whole subnet is on, for example 192.25.10.0 is the RIP used so that the Routers can talk to each other allowing devices from multiple buildings to ping outside their LAN. 
