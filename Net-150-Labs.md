@@ -16,8 +16,8 @@ Directory to all my Net-150 Labs
 
 [[Lab 4-3 Simple 2-Network Packet Tracer Lab]]
 
-[[Lab 7.1 VLSM - Deliverables 1, 2 & 3]]
-
 [[Lab 5-1 - Routing Class Lab]]
 
 [[Lab 6-3 - Classful Subnetting]]
+
+[[Lab 7.1 VLSM - Deliverables 1, 2 & 3]]
