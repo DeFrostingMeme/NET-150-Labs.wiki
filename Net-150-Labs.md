@@ -21,3 +21,9 @@ Directory to all my Net-150 Labs
 [[Lab 6-3 - Classful Subnetting]]
 
 [[Lab 7.1 VLSM - Deliverables 1, 2 & 3]]
+
+[[Lab 9.2 - Static Routes]]
+
+[[Lab 10-1 Packet Tracer - RIP Lab]]
+
+[[Lab 10-2 Packet Tracer - More RIP Routes]]
