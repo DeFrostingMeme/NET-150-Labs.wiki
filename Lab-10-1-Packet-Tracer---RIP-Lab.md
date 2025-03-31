@@ -1,10 +1,10 @@
 A brief (one sentence) summary describing what you did in the lab.
 Using RIP to do the routing for us rather than static routing.
 
-• Any commands or instructions that you found useful and will need to use again in the future.
-router rip
-version 2 (Upgrade to rip v2)
-network (destination Ip)
+• Any commands or instructions that you found useful and will need to use again in the future.<br/>
+router rip<br/>
+version 2 (Upgrade to rip v2)<br/>
+network (destination Ip)<br/>
 
 • Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.
 N/A
