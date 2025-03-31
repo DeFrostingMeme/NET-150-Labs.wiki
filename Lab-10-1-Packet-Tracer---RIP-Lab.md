@@ -1,5 +1,5 @@
 A brief (one sentence) summary describing what you did in the lab.
-Using RIP to do the routing for us rather than static routing, and making a VLAN.
+Using RIP to do the routing for us rather than static routing.
 
 • Any commands or instructions that you found useful and will need to use again in the future.
 router rip
