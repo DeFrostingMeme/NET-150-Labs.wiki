@@ -1,5 +1,5 @@
-Welcome to the NET-150-Labs wiki!
-Directory to all my Net-150 Labs
+Welcome to the NET-150-Labs wiki!<br/>
+Directory to all my Net-150 Labs<br/>
 
 [[Lab 1.1 Connectivity testing]]       
 
