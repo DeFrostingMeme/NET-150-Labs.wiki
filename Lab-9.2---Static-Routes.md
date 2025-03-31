@@ -1,7 +1,9 @@
 A brief (one sentence) summary describing what you did in the lab.
+
 Manually set up Routes so that the routers know where they would have to hop, to get to there destination.
 
 • Any commands or instructions that you found useful and will need to use again in the future.
+
 router rip (to config router)<br/>
 network (destination Ip subnet mask) (router that you need to hop to)<br/>
 
