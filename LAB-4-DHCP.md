@@ -15,3 +15,5 @@ DHCP ACK = dhcp server confirms that this is now your address
 Commands:
 firewall-cmd --list-all    A good help command for firewall
 systemctl status dhcpd
+
+[[Linux File Permissions]]
