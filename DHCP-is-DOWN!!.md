@@ -1,1 +1,3 @@
-uhhhh
+Our DHCP server was stolen from the office and we needed to get a VERY important client back online so they could continue their business as they where loosing lots of money.
+
+First thing I did was give that client a temporary Static IP so that they would be able to do their work and I could just focus on setting up the new DHCP server. I used our FS02 server as a temporary DHCP server, setting it up through a GUI and setting the Scope range.
